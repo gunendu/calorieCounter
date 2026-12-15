@@ -9,7 +9,7 @@ type ApplicationTest struct {
 }
 
 func (t *ApplicationTest) Before() {
-	println("Set up")
+	println("Set up Dummy")
 }
 
 func (t *ApplicationTest) TestThatIndexPageWorks() {
